@@ -1,0 +1,27 @@
+{
+  "alumno": {
+    "nombre": "Roni Duncan",
+    "apellido": "Gonzalez Martinez",
+    "dni": "44195660",
+    "correo": "roniduncang@gmail.com"
+  },
+  "actividad": {
+    "clase": "03",
+    "tema": "JSON y comunicación entre Android y el servidor",
+    "fecha_entrega": "2026-09-04"
+  },
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Producto A",
+      "precio": 1500.50,
+      "disponible": true
+    },
+    {
+      "id": 2,
+      "nombre": "Producto B",
+      "precio": 2300.75,
+      "disponible": false
+    }
+  ]
+}
